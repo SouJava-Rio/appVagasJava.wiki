@@ -4,6 +4,6 @@
 
 ### Autenticar Usuário
 
-### Cadastrar Vagas
+### Cadastrar Vaga
 
-### Fechar Vagas
+### Fechar Vaga
